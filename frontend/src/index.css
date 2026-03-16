@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+body {
+  @apply bg-slate-50 text-gray-900;
+}
+
+.dark body {
+  @apply bg-slate-900 text-white;
+}
+
+/* Feature 11: Clipboard Control */
+.secure-input {
+  -webkit-user-select: none;
+  /* Safari */
+  -moz-user-select: none;
+  /* Firefox */
+  -ms-user-select: none;
+  /* IE10+/Edge */
+  user-select: none;
+  /* Standard */
+  -webkit-touch-callout: none;
+}
+
+/* Disable selection generally on the dashboard for extra security or specific areas */
+.no-select {
+  user-select: none;
+}

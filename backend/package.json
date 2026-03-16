@@ -1,0 +1,39 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/startup.js",
+    "dev": "nodemon src/startup.js",
+    "generate-keys": "node scripts/generate_key_shares.js",
+    "test-security": "./scripts/test_security.sh",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.16.3",
+    "node-cron": "^4.2.1",
+    "redis": "^5.10.0",
+    "sequelize": "^6.37.7",
+    "shamir-secret-sharing": "^0.0.4",
+    "shamirs-secret-sharing": "^2.0.1",
+    "sqlite3": "^5.1.7",
+    "xss-clean": "^0.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
