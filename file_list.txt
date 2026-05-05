@@ -1,0 +1,6 @@
+.gitignore
+
+backend/src/config:
+database.js
+embeddedRedis.js
+redis.js
